@@ -2,7 +2,7 @@ import requests
 
 url = "https://servertest-sooty.vercel.app/api/upload"
 
-with open("fish.jpg", "rb") as image:
+with open("tests/fish.jpg", "rb") as image:
     response = requests.post(
         url,
         data=image,

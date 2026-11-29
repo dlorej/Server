@@ -30,6 +30,7 @@ export default async function handler(req, res) {
             {
                 access: 'public',
                 contentType: req.headers['content-type'],
+                addRandomSuffix: true,
             }
         );
 
